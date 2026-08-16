@@ -38,6 +38,4 @@ focus: Emergency Alert system, real-world problem solving.
                -Raspberry Pi
                -Thermal Camera
    current status: project presentation completed and selected. prototype development, device integration and deployment are currently in progress
-  
- d
  
