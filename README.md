@@ -1,16 +1,43 @@
-## Hi there 👋
+SKILLS
 
-<!--
-**Varshika-AI-DS/Varshika-AI-DS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+"PROGRAMMING"
+ - Python
+ - HTML & CSS
+ -Java Script Basics
 
-Here are some ideas to get you started:
+"DATA SEIENCE & AI"
+   -NumPy
+   -Pandas
+   -Data Analysis
+   -Exploratory Data Analysis(EDA)
+   -Machine Learning -learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+"TOOLS & PLATFORMS"
+    -Git & GitHub
+    -VS Code
+    -Google Cloud
+    -Claude
+
+
+ "CERTIFICATIONS"
+
+ -Google AI professional certificate - Coursera
+ -AI for Data Analysis - Google/Coursera
+
+ ## PROJECTS
+1. ACCIDENT VICTIM EMERGENCY AUTO ALERT SYSTEM (team project | completed)
+
+   Developed a system designed to automatically send emergency alerts during road accidents.
+focus: Emergency Alert system, real-world problem solving.
+
+2. ROAD HAZARD SENSE-AI POWERD BLIND SPOT SAFETY SYSTEM (team project | ongoing)
+
+     An AI-Poewred road safety solution designed to detect in blind-spot areas and provide real-time warnings.
+   technology: -python
+               -YOLOv8
+               -Raspberry Pi
+               -Thermal Camera
+   current status: project presentation completed and selected. prototype development, device integration and deployment are currently in progress
+  
+ d
+ 
